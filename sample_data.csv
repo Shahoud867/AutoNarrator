@@ -1,0 +1,11 @@
+Product,Category,Sales,Price,Rating,Region
+Laptop,Electronics,1250,899.99,4.5,North
+Smartphone,Electronics,2100,699.99,4.2,South
+Tablet,Electronics,800,399.99,4.0,East
+Headphones,Electronics,1500,199.99,4.7,West
+Monitor,Electronics,950,299.99,4.3,North
+Keyboard,Electronics,600,79.99,4.1,South
+Mouse,Electronics,750,49.99,4.4,East
+Speaker,Electronics,400,149.99,4.0,West
+Camera,Electronics,300,799.99,4.6,North
+Printer,Electronics,200,199.99,3.8,South
