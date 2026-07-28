@@ -1,4 +1,4 @@
-FROM python:3.11-slim AS base
+FROM python:3.14-slim AS base
 
 # espeak-ng is pyttsx3's Linux TTS backend; without it, narration silently
 # has no audio backend to render to. libsndfile1 supports pydub/audio I/O.
