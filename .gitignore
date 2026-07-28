@@ -23,6 +23,9 @@ wheels/
 venv/
 env/
 ENV/
+.venv/
+.venv-test/
+.python-version
 
 # IDE
 .vscode/
@@ -33,6 +36,19 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Testing & tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
 
 # Project specific
 plots/
