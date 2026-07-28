@@ -1,0 +1,17 @@
+.venv/
+.venv-test/
+__pycache__/
+*.pyc
+.git/
+.github/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+output/
+plots/
+tests/
+docs/
+*.md
+.env
